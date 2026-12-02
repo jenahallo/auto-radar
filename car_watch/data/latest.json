@@ -8,24 +8,24 @@
     "gearbox": "Automatická",
     "country": "ČR"
   },
-  "generated_at": "2026-11-30T20:00:05.387276+00:00",
-  "started_at": "2026-11-30T19:54:47.134488+00:00",
+  "generated_at": "2026-12-02T04:01:16.793411+00:00",
+  "started_at": "2026-12-02T03:54:28.039013+00:00",
   "lookback_days": 30,
   "sources": {
     "Sauto": {
       "state": "ok",
-      "scanned": 129,
+      "scanned": 135,
       "message": "",
-      "checked_at": "2026-11-30T19:54:49.493292+00:00"
+      "checked_at": "2026-12-02T03:54:30.870824+00:00"
     },
     "Sbazar": {
       "state": "ok",
-      "scanned": 310,
-      "pages": 83,
-      "unverified": 36,
+      "scanned": 326,
+      "pages": 76,
+      "unverified": 38,
       "failed_details": 0,
       "message": "",
-      "checked_at": "2026-11-30T20:00:05.387252+00:00"
+      "checked_at": "2026-12-02T04:01:16.793372+00:00"
     }
   },
   "items": [
@@ -37,14 +37,14 @@
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BEqULBZxGIgJ6RM/2661.jpeg",
       "location": "Hlavní město Praha",
       "published_at": "2026-11-27T18:05:49+00:00",
-      "updated_at": "2026-11-30T13:31:38+00:00",
+      "updated_at": "2026-12-01T14:33:18+00:00",
       "first_seen_at": "2026-11-29T15:58:40.250404+00:00",
       "year": 2015,
       "km": 78983,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/opel/mokka/211533387",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -62,7 +62,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/citroen/c4-cactus/211523304",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -81,7 +81,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -99,7 +99,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/skoda/fabia/211504620",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -110,14 +110,14 @@
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TB49GnCn40IaVnAF/9805.jpeg",
       "location": "Hlavní město Praha",
       "published_at": "2026-11-20T09:00:21+00:00",
-      "updated_at": "2026-11-30T13:07:20+00:00",
+      "updated_at": "2026-12-01T10:35:47+00:00",
       "first_seen_at": "2026-11-20T15:53:53.004375+00:00",
       "year": 2018,
       "km": 104429,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/citroen/c3-aircross/211481178",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -135,25 +135,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/renault/kadjar/211465734",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
-      "stale": false
-    },
-    {
-      "id": "sauto:211465275",
-      "source": "Sauto",
-      "title": "Volkswagen Tiguan, 2.0 TSi, 4 Motion, DSG, CZ",
-      "price": 209900,
-      "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdk3whEDH4FIYpuSl/a029.jpeg",
-      "location": "Sokolov",
-      "published_at": "2026-11-17T11:22:27+00:00",
-      "updated_at": "2026-11-23T19:03:54+00:00",
-      "first_seen_at": "2026-11-17T16:39:05.372274+00:00",
-      "year": 2015,
-      "km": 116600,
-      "fuel": "Benzín",
-      "gearbox": "Automatická",
-      "url": "https://www.sauto.cz/osobni/detail/volkswagen/tiguan/211465275",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -164,14 +146,32 @@
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrBH1sbl6TIeZaQw/d81b.jpeg",
       "location": "Hlavní město Praha",
       "published_at": "2026-11-15T18:01:50+00:00",
-      "updated_at": "2026-11-30T14:41:22+00:00",
+      "updated_at": "2026-12-01T15:36:54+00:00",
       "first_seen_at": "2026-11-16T16:42:34.011770+00:00",
       "year": 2017,
       "km": 61216,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/108/211456848",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
+      "stale": false
+    },
+    {
+      "id": "sauto:211452936",
+      "source": "Sauto",
+      "title": "Peugeot 208, 1.2PT,ČR,AT,park.čidla",
+      "price": 165000,
+      "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdkDyuEmf1aIXqQdy/5e70.jpeg",
+      "location": "Hlavní město Praha",
+      "published_at": "2026-11-14T12:01:45+00:00",
+      "updated_at": "2026-12-02T03:31:16+00:00",
+      "first_seen_at": "2026-12-02T03:54:29.527920+00:00",
+      "year": 2018,
+      "km": 59223,
+      "fuel": "Benzín",
+      "gearbox": "Automatická",
+      "url": "https://www.sauto.cz/osobni/detail/peugeot/208/211452936",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -179,17 +179,17 @@
       "source": "Sauto",
       "title": "Renault Clio, 1.2 TCe,Intense,AT",
       "price": 165000,
-      "image": "https://d19-a.sdn.cz/d_19/c_img_qH_C/kO20jS1CRvwK7dEDdIgZNeR/9379.jpeg",
+      "image": "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4B7zq031IgujXd/a53f.jpeg",
       "location": "Hlavní město Praha",
       "published_at": "2026-11-13T15:09:00+00:00",
-      "updated_at": "2026-11-30T17:39:20+00:00",
+      "updated_at": "2026-12-01T07:47:29+00:00",
       "first_seen_at": "2026-11-14T13:55:02.734590+00:00",
       "year": 2016,
       "km": 109649,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/renault/clio/211450311",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -207,7 +207,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/2008/211448388",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -225,25 +225,25 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/2008/211425516",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
       "id": "sauto:211420503",
       "source": "Sauto",
       "title": "Renault Captur, 1.2 TCe 88 kW",
-      "price": 199990,
+      "price": 179990,
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkCJCefFd03IUEpk1/eb2f.jpeg",
       "location": "Nymburk",
       "published_at": "2026-11-09T15:30:25+00:00",
-      "updated_at": "2026-11-18T01:55:29+00:00",
+      "updated_at": "2026-12-01T07:03:20+00:00",
       "first_seen_at": "2026-11-09T17:06:08.146315+00:00",
       "year": 2015,
       "km": 84400,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/renault/captur/211420503",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -261,7 +261,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/kia/cee-d/211420086",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -279,7 +279,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/volkswagen/golf/211406736",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -297,7 +297,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/opel/crossland-x/211406184",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -308,14 +308,14 @@
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdk3whECcODIYNZ1q/f45b.jpeg",
       "location": "Benešov",
       "published_at": "2026-11-06T11:21:40+00:00",
-      "updated_at": "2026-11-30T15:14:19+00:00",
+      "updated_at": "2026-12-01T14:54:26+00:00",
       "first_seen_at": "2026-11-06T14:45:20.783511+00:00",
       "year": 2017,
       "km": 90151,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/renault/megane/211405575",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -333,7 +333,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/2008/211402290",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -351,7 +351,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/2008/211400280",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -362,32 +362,32 @@
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3whEMLSxIS0Z85/5bd4.jpeg",
       "location": "Benešov",
       "published_at": "2026-11-03T11:09:19+00:00",
-      "updated_at": "2026-11-30T15:12:48+00:00",
+      "updated_at": "2026-12-01T14:53:04+00:00",
       "first_seen_at": "2026-11-03T14:49:33.015148+00:00",
       "year": 2017,
       "km": 57596,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/skoda/citigo/211384821",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
       "id": "sauto:211380588",
       "source": "Sauto",
       "title": "Peugeot 308, 1.2 PT,Allure,AT,navi",
-      "price": 200700,
+      "price": 210000,
       "image": "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkBQkMFGq4vIR2wfV/b6de.jpeg",
       "location": "Hlavní město Praha",
       "published_at": "2026-11-02T15:04:51+00:00",
-      "updated_at": "2026-11-24T07:52:10+00:00",
+      "updated_at": "2026-11-30T21:40:40+00:00",
       "first_seen_at": "2026-11-02T16:47:05.549932+00:00",
       "year": 2019,
       "km": 65712,
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/peugeot/308/211380588",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     },
     {
@@ -405,11 +405,68 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "url": "https://www.sauto.cz/osobni/detail/fiat/500/211380585",
-      "last_seen_at": "2026-11-30T19:54:49.493292+00:00",
+      "last_seen_at": "2026-12-02T03:54:30.870824+00:00",
       "stale": false
     }
   ],
   "unverified": [
+    {
+      "id": "sbazar:236444371",
+      "source": "Sbazar",
+      "title": "Mercedes Benz A 150 Avangarde automat",
+      "price": 59000,
+      "image": "https://d46-a.sdn.cz/d_46/c_img_qI_A/oQOEYyzfcuBIwFHBGxIhDrAB/ba0c.jpeg",
+      "location": "Vestec",
+      "published_at": "2026-12-01T20:25:05+00:00",
+      "updated_at": "2026-12-01T20:29:04+00:00",
+      "first_seen_at": "2026-12-02T03:58:31.010549+00:00",
+      "url": "https://www.sbazar.cz/inzerat/236444371-mercedes-benz-a-150-avangarde-automat",
+      "year": null,
+      "km": null,
+      "fuel": null,
+      "gearbox": "Automatická",
+      "parser_version": 2,
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
+      "stale": false
+    },
+    {
+      "id": "sbazar:236421268",
+      "source": "Sbazar",
+      "title": "Citroën Grand C4 Picasso 2.0 BlueHDi (110 kW)",
+      "price": 190000,
+      "image": "https://d46-a.sdn.cz/d_46/c_img_qI_A/oPX96rkix4TqWfBH0IgxaZK/bc9c.jpeg",
+      "location": "Dobrčice",
+      "published_at": "2026-12-01T09:38:16+00:00",
+      "updated_at": "2026-12-01T09:47:29+00:00",
+      "first_seen_at": "2026-12-02T03:58:39.528244+00:00",
+      "url": "https://www.sbazar.cz/inzerat/236421268-citroen-grand-c4-picasso-20-bluehdi-110-kw",
+      "year": 2016,
+      "km": null,
+      "fuel": null,
+      "gearbox": "Automatická",
+      "parser_version": 2,
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
+      "stale": false
+    },
+    {
+      "id": "sbazar:236409928",
+      "source": "Sbazar",
+      "title": "Osobní automobil",
+      "price": 89990,
+      "image": "https://d46-a.sdn.cz/d_46/c_img_qH_C/oPX96rkix4Bz0dhXbIgc8cR/f92d.jpeg",
+      "location": "Pelhřimov",
+      "published_at": "2026-11-30T20:01:35+00:00",
+      "updated_at": "2026-11-30T20:10:48+00:00",
+      "first_seen_at": "2026-12-02T03:58:41.349767+00:00",
+      "url": "https://www.sbazar.cz/inzerat/236409928-osobni-automobil",
+      "year": null,
+      "km": null,
+      "fuel": null,
+      "gearbox": "Automatická",
+      "parser_version": 2,
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
+      "stale": false
+    },
     {
       "id": "sbazar:236409163",
       "source": "Sbazar",
@@ -426,7 +483,7 @@
       "fuel": null,
       "gearbox": null,
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -437,7 +494,7 @@
       "image": "https://d46-a.sdn.cz/d_46/c_img_qH_C/nOcRhi5X5H2YwaEXyIgboMK/8f9d.jpeg",
       "location": "Hlavnice",
       "published_at": "2026-11-30T19:13:08+00:00",
-      "updated_at": "2026-11-30T19:17:54+00:00",
+      "updated_at": "2026-12-01T06:38:25+00:00",
       "first_seen_at": "2026-11-30T19:58:09.108481+00:00",
       "url": "https://www.sbazar.cz/inzerat/236408344-opel-mokka-14-turbo-103kw-rv201510",
       "year": 2015,
@@ -445,7 +502,7 @@
       "fuel": null,
       "gearbox": null,
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -464,7 +521,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -483,7 +540,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -502,7 +559,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -521,7 +578,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -540,7 +597,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -559,7 +616,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -578,7 +635,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -597,7 +654,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -616,7 +673,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -635,7 +692,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -654,7 +711,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -673,7 +730,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -692,7 +749,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -711,7 +768,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -730,7 +787,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -749,7 +806,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -768,7 +825,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -787,7 +844,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -806,7 +863,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -825,7 +882,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -844,7 +901,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -863,45 +920,45 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
       "id": "sbazar:235781100",
       "source": "Sbazar",
-      "title": "Nissan Qashqai 2,0 i AUTOMAT 1.MAJ.,PR.SERVIS",
+      "title": "Nissan Qashqai 2,0i AUTOMAT PR.SERVIS,SUPER VÝBAVA",
       "price": 184900,
       "image": "https://d46-a.sdn.cz/d_46/c_img_qH_B/kb4JgeTdkBcInfF7EQIVuaPD/9a56.jpeg",
       "location": "Praha",
       "published_at": "2026-11-12T12:10:30+00:00",
-      "updated_at": "2026-11-24T08:10:35+00:00",
+      "updated_at": "2026-12-01T10:04:11+00:00",
       "first_seen_at": "2026-11-12T15:46:48.205834+00:00",
-      "url": "https://www.sbazar.cz/inzerat/235781100-nissan-qashqai-20-i-automat-1majprservis",
+      "url": "https://www.sbazar.cz/inzerat/235781100-nissan-qashqai-20i-automat-prservissuper-vybava",
       "year": null,
       "km": 92386,
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
       "id": "sbazar:235781040",
       "source": "Sbazar",
-      "title": "Opel Meriva 1,6 i AUTOMAT, PR.SERVIS, 116 tis. KM",
-      "price": 68900,
+      "title": "Opel Meriva 1,6 i AUTOMAT,116 tis. KM,TOP STAV",
+      "price": 58900,
       "image": "https://d46-a.sdn.cz/d_46/c_img_qH_B/nQO0xPd86TDyA6jpt8IVuWfg/35a0.jpeg",
       "location": "Praha",
       "published_at": "2026-11-12T12:08:19+00:00",
-      "updated_at": "2026-11-24T08:10:33+00:00",
+      "updated_at": "2026-12-01T11:39:15+00:00",
       "first_seen_at": "2026-11-12T15:46:48.936761+00:00",
-      "url": "https://www.sbazar.cz/inzerat/235781040-opel-meriva-16-i-automat-prservis-116-tis-km",
+      "url": "https://www.sbazar.cz/inzerat/235781040-opel-meriva-16-i-automat116-tis-kmtop-stav",
       "year": null,
       "km": 116762,
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -920,18 +977,18 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
       "id": "sbazar:235612233",
       "source": "Sbazar",
       "title": "Honda CR-V 2.0i , 4x4, automat",
-      "price": 219000,
-      "image": "https://d46-a.sdn.cz/d_46/c_img_qH_A/kb4JgeTdkCJCefEWaLISgcKg/e238.jpeg",
+      "price": 209000,
+      "image": "https://d46-a.sdn.cz/d_46/c_img_qH_A/kb4JgeTdkbxLFESlpISgb4x/4d12.jpeg",
       "location": "Štěpánovice",
       "published_at": "2026-11-06T23:47:28+00:00",
-      "updated_at": "2026-11-22T02:02:16+00:00",
+      "updated_at": "2026-12-01T21:48:22+00:00",
       "first_seen_at": "2026-11-22T15:04:47.410371+00:00",
       "url": "https://www.sbazar.cz/inzerat/235612233-honda-cr-v-20i-4x4-automat",
       "year": null,
@@ -939,7 +996,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -958,7 +1015,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -977,7 +1034,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -996,7 +1053,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -1015,7 +1072,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -1034,7 +1091,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -1053,7 +1110,7 @@
       "fuel": "Benzín",
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     },
     {
@@ -1072,26 +1129,7 @@
       "fuel": null,
       "gearbox": "Automatická",
       "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
-      "stale": false
-    },
-    {
-      "id": "sbazar:235429419",
-      "source": "Sbazar",
-      "title": "Tucson N Line 4x4,převzetí OL,bonus 36 866 Kč+pneu",
-      "price": 10156,
-      "image": "https://d46-a.sdn.cz/d_46/c_img_qH_A/kb4JgeTdk3whEGnoGIPK8gS/db44.jpeg",
-      "location": "Praha",
-      "published_at": "2026-11-01T06:16:31+00:00",
-      "updated_at": "2026-11-09T04:15:39+00:00",
-      "first_seen_at": "2026-11-07T13:45:58.789114+00:00",
-      "url": "https://www.sbazar.cz/inzerat/235429419-tucson-n-line-4x4prevzeti-olbonus-36-866-kc-pneu",
-      "year": null,
-      "km": 25000,
-      "fuel": null,
-      "gearbox": "Automatická",
-      "parser_version": 2,
-      "last_seen_at": "2026-11-30T20:00:05.387252+00:00",
+      "last_seen_at": "2026-12-02T04:01:16.793372+00:00",
       "stale": false
     }
   ]
